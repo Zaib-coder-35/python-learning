@@ -1,0 +1,5 @@
+
+MAIN MENU
+Play game
+View rules
+Exit

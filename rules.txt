@@ -1,0 +1,5 @@
+Rules:
+1. Rock beats Scissors.
+2. Scissors beats Paper.
+3. Paper beats Rock.
+4. Matching choices result in a draw.
